@@ -1,0 +1,45 @@
+{
+    "name": "gemvc/response-html",
+    "description": "Opt-in HTML web page response, XSS-safe template engine, layouts, and data injection for GEMVC (implements gemvc/response-contracts).",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["gemvc", "http", "html", "template", "views", "layouts", "xss-safe", "response", "openswoole", "frankenphp"],
+    "authors": [
+        {
+            "name": "Ali Khorsandfard",
+            "homepage": "https://www.gemvc.de"
+        }
+    ],
+    "homepage": "https://github.com/gemvc/response-html",
+    "support": {
+        "issues": "https://github.com/gemvc/response-html/issues",
+        "source": "https://github.com/gemvc/response-html"
+    },
+    "require": {
+        "php": ">=8.2",
+        "gemvc/response-contracts": "^1.0"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Gemvc\\Response\\Html\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Gemvc\\Response\\Html\\Tests\\": "tests/"
+        }
+    },
+    "archive": {
+        "exclude": ["/tests", "/.github", "/.phpunit.cache", "/.phpunit.result.cache", "/phpunit.xml", "/phpstan.neon"]
+    },
+    "scripts": {
+        "phpstan": "phpstan analyse --no-progress",
+        "test": "phpunit --no-coverage"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
